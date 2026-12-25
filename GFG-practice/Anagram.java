@@ -35,5 +35,5 @@ class Anagram {
             System.out.println("The two strings are not"
                     + " anagram of each other");
     }
-}
+}///////hjfudfyh
 
